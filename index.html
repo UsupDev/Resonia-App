@@ -157,7 +157,8 @@ h1 span,h2 span{color:inherit}
 <div class="pan"><h3>Yasin Audio</h3><p>Proyek lain dari UsupDev di GitHub.</p><a class="btn" href="https://github.com/UsupDev/Yasin-Audio-" target="_blank" rel="noopener">Buka Yasin Audio</a></div>
 <p style="margin-top:20px"><a class="btn g" href="https://github.com/UsupDev" target="_blank" rel="noopener">GitHub UsupDev</a></p>
 </section>
-<footer><div>Dikembangkan oleh <b>UsupYete DEV</b></div><div>Resonia</div></footer>
+<footer>
+<p id="vc" hidden style="margin:0 0 10px;font-weight:700"><span id="vn"></span> pengunjung</p><div>Dikembangkan oleh <b>UsupYete DEV</b></div><div>Resonia</div></footer>
 </main>
 <div id="toast" role="status"></div>
 
@@ -204,6 +205,11 @@ for(var i=0;i<ds.length;i++){ds[i].addEventListener("click",function(e){
  if(APK_URL){e.preventDefault();location.href=APK_URL}
  else if(this.id=="dl"){e.preventDefault();toast("Tautan unduhan belum tersedia.")}
 })}
+</script>
+<script data-goatcounter="https://resonia.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){try{fetch("https://resonia.goatcounter.com/counter/TOTAL.json").then(function(r){return r.ok?r.json():null}).then(function(d){
+if(d&&d.count){document.getElementById("vn").textContent=d.count;document.getElementById("vc").hidden=false}}).catch(function(){})}catch(e){}})();
 </script>
 </body>
 </html>
